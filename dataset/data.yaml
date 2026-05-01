@@ -1,0 +1,40 @@
+path: .
+
+train: images/train
+val: images/train   # (same, if you don’t have validation split)
+
+names:
+  0: zero
+  1: ek
+  2: do
+  3: teen
+  4: char
+  5: pach
+  6: cha
+  7: sat
+  8: aath
+  9: na
+  10: Ka
+  11: ko
+  12: kha
+  13: ga
+  14: ch
+  15: ja
+  16: jha
+  17: yan
+  18: Di
+  19: ta
+  20: nah
+  21: pa
+  22: pra
+  23: ba
+  24: baa
+  25: bhe
+  26: ma
+  27: mey
+  28: ya
+  29: lu
+  30: si
+  31: su
+  32: se
+  33: ha
